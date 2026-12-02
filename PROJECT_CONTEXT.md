@@ -4,7 +4,7 @@ Read this first before any work on the xsim.dev site, and keep it as the project
 
 ## What this is
 
-B2B marketing and lead-generation site for **xSim**, simulation-based executive development (the venture previously called EDGE / EDGE Team Dynamics). Market: Israel-based companies and Israeli-led leadership teams. Founders: Jeremy Stein (simulation architect and lead facilitator) and Larry Shertz (go-to-market and commercial strategy). Both are named on the site, with very short bios on `/team/` and `/he/team/`, linked from the Why xSim section.
+B2B marketing and lead-generation site for **xSim**, simulation-based executive development (the venture previously called EDGE / EDGE Team Dynamics). Market: leadership teams in Israel. Founders: Jeremy Stein (simulation architect and lead facilitator) and Larry Shertz (go-to-market and commercial strategy). Both are named on the site, with very short bios on `/team/` and `/he/team/`, linked from the Why xSim section.
 
 **Goal of the site:** give senior buyers (CEO, CHRO/VP HR, Chief of Staff) high-quality, high-level information, then convert them into a **briefing request**: a sales meeting where the client pitch deck is presented. The site is not the pitch itself.
 
